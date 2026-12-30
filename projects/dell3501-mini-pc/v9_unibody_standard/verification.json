@@ -1,0 +1,4671 @@
+{
+  "units": "mm",
+  "structural_summary": {
+    "printable_designs": 37,
+    "installed_parts": 36,
+    "screws": 89,
+    "nuts": 162,
+    "seam_screws": 0,
+    "panel_thickness_mm": 3.2,
+    "base_corner_R_mm": 4,
+    "part_volume_mm3": {
+      "lower_left_vent_panel": 20870.015,
+      "mobo_io_shield_left": 10756.79,
+      "gpu_pcie_bracket_shield": 17403.247,
+      "lower_right_psu_inlet": 21287.166,
+      "io_shield_right": 11718.385,
+      "upper_right_exhaust": 17114.632,
+      "psu_rear_mount_shield": 30205.978,
+      "mobo_rear_exhaust_shield": 15281.496,
+      "rear_service": 18319.155,
+      "rear_6015": 20371.726,
+      "foot_LF": 819.762,
+      "foot_LB": 819.762,
+      "foot_RF": 819.762,
+      "foot_RB": 819.762,
+      "rear_spine": 31806.171,
+      "sata_caddy": 30721.185,
+      "psu_clamp_bar": 11284.597,
+      "riser_mount_plate": 21351.672,
+      "riser_slider_32": 310.172,
+      "riser_washer_32": 64.607,
+      "riser_slider_148": 310.172,
+      "riser_washer_148": 75.758,
+      "gpu_tail_support": 4663.269,
+      "io_board_bracket": 8781.395,
+      "io_washer": 54.395,
+      "fpc_clamp": 1122.122,
+      "fan_6015_grille": 4192.766,
+      "fan_6015_blank_cover": 5759.32,
+      "unibody_base_tub": 269547.559,
+      "unibody_lid": 101426.725,
+      "unibody_insulator": 137545.768,
+      "unibody_deck": 132730.581,
+      "unibody_front": 165264.806,
+      "rear_vent_beam": 54727.395,
+      "duct": 45065.126,
+      "tail_slide": 541.515,
+      "fan_clamp": 6940.458
+    },
+    "supports_xyz_mm": [
+      [
+        9.5,
+        11.5
+      ],
+      [
+        9.5,
+        174.5
+      ],
+      [
+        244.5,
+        11.5
+      ],
+      [
+        244.5,
+        174.5
+      ]
+    ],
+    "case_mm": [
+      254,
+      186,
+      132
+    ]
+  },
+  "GPU_max": [
+    236,
+    120,
+    44
+  ],
+  "cable": {
+    "nominal": 100,
+    "required_mm": 64.91592653589794,
+    "allowance": 35.08407346410206,
+    "installed_polyline_mm": 99.99537415206532,
+    "radii": [
+      6,
+      8,
+      10
+    ],
+    "start": [
+      70,
+      47,
+      61.5
+    ],
+    "end": [
+      70,
+      24,
+      92
+    ]
+  },
+  "hardware": {
+    "mobo_GD15A": [
+      [
+        4.0,
+        20.0,
+        58.2
+      ],
+      [
+        192.0,
+        165.0,
+        59.8
+      ]
+    ],
+    "mobo_daughter": [
+      [
+        217.0,
+        21.0,
+        58.2
+      ],
+      [
+        250.0,
+        94.0,
+        59.8
+      ]
+    ],
+    "mobo_fpc": [
+      [
+        192.0,
+        47.0,
+        58.0
+      ],
+      [
+        217.0,
+        62.0,
+        58.4
+      ]
+    ],
+    "mobo_edge0": [
+      [
+        3.0,
+        55.0,
+        59.35
+      ],
+      [
+        16.0,
+        71.0,
+        66.65
+      ]
+    ],
+    "mobo_insert0": [
+      [
+        4.0,
+        56.5,
+        62.575
+      ],
+      [
+        13.0,
+        69.5,
+        63.425
+      ]
+    ],
+    "mobo_edge1": [
+      [
+        3.0,
+        77.3,
+        56.1
+      ],
+      [
+        16.0,
+        94.3,
+        69.9
+      ]
+    ],
+    "mobo_insert1": [
+      [
+        4.0,
+        78.8,
+        62.575
+      ],
+      [
+        13.0,
+        92.8,
+        63.425
+      ]
+    ],
+    "mobo_edge2": [
+      [
+        3.0,
+        99.2,
+        59.1
+      ],
+      [
+        16.0,
+        114.2,
+        66.9
+      ]
+    ],
+    "mobo_insert2": [
+      [
+        4.0,
+        100.7,
+        62.575
+      ],
+      [
+        13.0,
+        112.7,
+        63.425
+      ]
+    ],
+    "mobo_edge3": [
+      [
+        3.0,
+        120.1,
+        59.1
+      ],
+      [
+        16.0,
+        135.1,
+        66.9
+      ]
+    ],
+    "mobo_insert3": [
+      [
+        4.0,
+        121.6,
+        62.575
+      ],
+      [
+        13.0,
+        133.6,
+        63.425
+      ]
+    ],
+    "mobo_io0": [
+      [
+        238.0,
+        36.5,
+        59.1
+      ],
+      [
+        251.0,
+        51.5,
+        66.9
+      ]
+    ],
+    "mobo_tongue0": [
+      [
+        241.0,
+        38.0,
+        62.575
+      ],
+      [
+        250.0,
+        50.0,
+        63.425
+      ]
+    ],
+    "mobo_io1": [
+      [
+        238.0,
+        58.5,
+        61.35
+      ],
+      [
+        251.0,
+        85.5,
+        64.65
+      ]
+    ],
+    "mobo_tongue1": [
+      [
+        241.0,
+        60.0,
+        62.575
+      ],
+      [
+        250.0,
+        84.0,
+        63.425
+      ]
+    ],
+    "mobo_audio": [
+      [
+        3.0,
+        143.5,
+        59.6
+      ],
+      [
+        16.0,
+        150.3,
+        66.4
+      ]
+    ],
+    "mobo_barrel": [
+      [
+        19.2,
+        165.0,
+        58.2
+      ],
+      [
+        28.8,
+        181.0,
+        67.8
+      ]
+    ],
+    "mobo_cpu": [
+      [
+        86.0,
+        35.0,
+        59.8
+      ],
+      [
+        153.0,
+        127.0,
+        61.6
+      ]
+    ],
+    "mobo_spreader": [
+      [
+        119.0,
+        100.0,
+        61.5
+      ],
+      [
+        153.0,
+        127.0,
+        63.0
+      ]
+    ],
+    "mobo_heatpipe": [
+      [
+        100.0,
+        108.0,
+        63.0
+      ],
+      [
+        140.0,
+        162.0,
+        66.0
+      ]
+    ],
+    "mobo_fins": [
+      [
+        44.5,
+        162.0,
+        56.0
+      ],
+      [
+        111.2,
+        180.9,
+        69.8
+      ]
+    ],
+    "mobo_blower": [
+      [
+        50.0,
+        99.0,
+        59.8
+      ],
+      [
+        106.0,
+        149.2486,
+        67.0
+      ]
+    ],
+    "mobo_impeller": [
+      [
+        52.54105,
+        101.5277,
+        60.0
+      ],
+      [
+        103.49979,
+        152.49953,
+        66.7
+      ]
+    ],
+    "mobo_hub": [
+      [
+        73.0,
+        122.0,
+        66.7
+      ],
+      [
+        83.0,
+        132.0,
+        67.0
+      ]
+    ],
+    "mobo_dimm0": [
+      [
+        109.0,
+        25.0,
+        60.0
+      ],
+      [
+        174.0,
+        49.0,
+        61.1
+      ]
+    ],
+    "mobo_ram0": [
+      [
+        112.0,
+        30.0,
+        61.1
+      ],
+      [
+        171.4,
+        44.0,
+        62.5
+      ]
+    ],
+    "mobo_edge_gold0": [
+      [
+        110.0,
+        25.0,
+        61.1
+      ],
+      [
+        172.0,
+        27.0,
+        61.25
+      ]
+    ],
+    "mobo_socket0": [
+      [
+        107.0,
+        23.0,
+        59.8
+      ],
+      [
+        174.0,
+        25.0,
+        64.1
+      ]
+    ],
+    "mobo_dimm1": [
+      [
+        109.0,
+        70.0,
+        60.0
+      ],
+      [
+        174.0,
+        94.0,
+        61.1
+      ]
+    ],
+    "mobo_ram1": [
+      [
+        112.0,
+        75.0,
+        61.1
+      ],
+      [
+        171.4,
+        89.0,
+        62.5
+      ]
+    ],
+    "mobo_edge_gold1": [
+      [
+        110.0,
+        70.0,
+        61.1
+      ],
+      [
+        172.0,
+        72.0,
+        61.25
+      ]
+    ],
+    "mobo_socket1": [
+      [
+        107.0,
+        68.0,
+        59.8
+      ],
+      [
+        174.0,
+        70.0,
+        64.1
+      ]
+    ],
+    "mobo_ssd_pad": [
+      [
+        60.0,
+        31.0,
+        59.8
+      ],
+      [
+        80.0,
+        47.0,
+        61.0
+      ]
+    ],
+    "mobo_headers": [
+      [
+        164.0,
+        36.0,
+        57.0
+      ],
+      [
+        186.0,
+        66.0,
+        61.2
+      ]
+    ],
+    "mobo_controllers": [
+      [
+        23.0,
+        62.0,
+        59.8
+      ],
+      [
+        184.0,
+        143.0,
+        61.3
+      ]
+    ],
+    "mobo_passives": [
+      [
+        27.0,
+        34.0,
+        59.8
+      ],
+      [
+        52.4,
+        90.0,
+        61.4
+      ]
+    ],
+    "mobo_io_chip": [
+      [
+        222.0,
+        55.0,
+        59.8
+      ],
+      [
+        233.0,
+        66.0,
+        61.6
+      ]
+    ],
+    "gpu_bracket": [
+      [
+        3.0,
+        31.0,
+        81.2
+      ],
+      [
+        15.0,
+        151.0,
+        125.2
+      ]
+    ],
+    "gpu_DP_HDMI": [
+      [
+        4.0,
+        39.5,
+        88.54
+      ],
+      [
+        16.0,
+        130.0,
+        97.54
+      ]
+    ],
+    "gpu_contacts": [
+      [
+        5.0,
+        41.5,
+        92.54
+      ],
+      [
+        13.0,
+        128.0,
+        93.54
+      ]
+    ],
+    "gpu_pcb": [
+      [
+        4.0,
+        31.0,
+        86.65
+      ],
+      [
+        240.0,
+        149.0,
+        88.25
+      ]
+    ],
+    "gpu_backplate": [
+      [
+        6.0,
+        34.0,
+        81.2
+      ],
+      [
+        240.0,
+        148.0,
+        85.2
+      ]
+    ],
+    "gpu_edge": [
+      [
+        38.0,
+        27.0,
+        86.65
+      ],
+      [
+        124.78,
+        31.0,
+        88.25
+      ]
+    ],
+    "gpu_sink": [
+      [
+        21.0,
+        38.0,
+        89.0
+      ],
+      [
+        235.25,
+        135.0,
+        107.0
+      ]
+    ],
+    "gpu_pipes": [
+      [
+        19.0,
+        136.0,
+        95.0
+      ],
+      [
+        191.0,
+        149.0,
+        101.0
+      ]
+    ],
+    "gpu_shroud": [
+      [
+        17.0,
+        32.0,
+        107.0
+      ],
+      [
+        239.0,
+        150.0,
+        125.0
+      ]
+    ],
+    "gpu_fans": [
+      [
+        25.6126,
+        43.41363,
+        107.5
+      ],
+      [
+        230.99687,
+        138.99295,
+        123.5
+      ]
+    ],
+    "gpu_hub": [
+      [
+        62.5,
+        80.5,
+        123.5
+      ],
+      [
+        193.5,
+        101.5,
+        124.5
+      ]
+    ],
+    "gpu_rings": [
+      [
+        21.0,
+        39.0,
+        125.0
+      ],
+      [
+        235.0,
+        143.0,
+        125.2
+      ]
+    ],
+    "gpu_power8": [
+      [
+        193.0,
+        137.0,
+        88.3
+      ],
+      [
+        215.0,
+        151.0,
+        98.3
+      ]
+    ],
+    "riser_board": [
+      [
+        26.0,
+        24.0,
+        82.0
+      ],
+      [
+        154.0,
+        26.0,
+        110.0
+      ]
+    ],
+    "riser_x16": [
+      [
+        35.0,
+        26.0,
+        82.0
+      ],
+      [
+        135.0,
+        31.0,
+        96.0
+      ]
+    ],
+    "riser_latch": [
+      [
+        131.0,
+        26.0,
+        96.0
+      ],
+      [
+        138.0,
+        30.0,
+        98.0
+      ]
+    ],
+    "riser_power4": [
+      [
+        138.0,
+        10.0,
+        100.5
+      ],
+      [
+        153.0,
+        24.0,
+        109.5
+      ]
+    ],
+    "riser_caps": [
+      [
+        36.5,
+        26.0,
+        98.5
+      ],
+      [
+        130.5,
+        30.0,
+        103.5
+      ]
+    ],
+    "riser_ribbon": [
+      [
+        58.0,
+        13.55,
+        61.05
+      ],
+      [
+        81.85,
+        67.13806,
+        92.45
+      ]
+    ],
+    "riser_stripe": [
+      [
+        61.85,
+        13.55,
+        61.05
+      ],
+      [
+        82.0,
+        67.13806,
+        92.45
+      ]
+    ],
+    "riser_M2": [
+      [
+        59.0,
+        32.0,
+        61.0
+      ],
+      [
+        81.0,
+        47.0,
+        62.0
+      ]
+    ],
+    "storage_flex_1U": [
+      [
+        17.0,
+        99.5,
+        6.5
+      ],
+      [
+        167.0,
+        181.0,
+        47.0
+      ]
+    ],
+    "storage_C14": [
+      [
+        52.0,
+        172.0,
+        14.25
+      ],
+      [
+        86.0,
+        181.0,
+        39.25
+      ]
+    ],
+    "storage_pins": [
+      [
+        60.0,
+        174.0,
+        23.0
+      ],
+      [
+        78.0,
+        180.0,
+        32.3
+      ]
+    ],
+    "storage_grill": [
+      [
+        111.0,
+        180.0,
+        7.75
+      ],
+      [
+        149.0,
+        181.0,
+        45.75
+      ]
+    ],
+    "storage_rotor": [
+      [
+        111.59692,
+        174.0,
+        8.15346
+      ],
+      [
+        148.99694,
+        179.0,
+        45.74311
+      ]
+    ],
+    "storage_battery": [
+      [
+        21.0,
+        3.8,
+        6.5
+      ],
+      [
+        208.0,
+        95.3,
+        16.0
+      ]
+    ],
+    "storage_label": [
+      [
+        44.0,
+        24.0,
+        16.0
+      ],
+      [
+        192.0,
+        81.0,
+        16.1
+      ]
+    ],
+    "storage_ssd": [
+      [
+        42.0,
+        21.0,
+        27.5
+      ],
+      [
+        142.0,
+        91.0,
+        37.0
+      ]
+    ],
+    "storage_badge": [
+      [
+        54.0,
+        28.0,
+        37.0
+      ],
+      [
+        126.0,
+        79.0,
+        37.4
+      ]
+    ],
+    "storage_sata": [
+      [
+        142.0,
+        40.0,
+        29.0
+      ],
+      [
+        146.0,
+        76.0,
+        32.0
+      ]
+    ],
+    "storage_leads": [
+      [
+        146.0,
+        19.0,
+        16.0
+      ],
+      [
+        211.0,
+        159.0,
+        107.0
+      ]
+    ],
+    "storage_fan_6015": [
+      [
+        178.0,
+        166.0,
+        62.0
+      ],
+      [
+        238.0,
+        181.0,
+        122.0
+      ]
+    ],
+    "storage_extractor": [
+      [
+        181.51421,
+        169.0,
+        65.00592
+      ],
+      [
+        234.99737,
+        178.0,
+        118.65268
+      ]
+    ]
+  },
+  "joints": [
+    {
+      "use": "显卡金属耳片",
+      "parts": [
+        "gpu_pcie_bracket_shield"
+      ],
+      "axis": "Y",
+      "entry": [
+        9,
+        150,
+        93.04
+      ],
+      "end": 158,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": true,
+      "tip": 158,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 154.1,
+      "pocket": 4.2,
+      "id": "M3_001",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "显卡金属耳片",
+      "parts": [
+        "gpu_pcie_bracket_shield"
+      ],
+      "axis": "Y",
+      "entry": [
+        9,
+        150,
+        113.36
+      ],
+      "end": 158,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": true,
+      "tip": 158,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 154.1,
+      "pocket": 4.2,
+      "id": "M3_002",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "lower_left_vent_panel",
+        "unibody_insulator"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        24,
+        46
+      ],
+      "end": 14,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_003",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "mobo_io_shield_left",
+        "unibody_deck"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        24,
+        71
+      ],
+      "end": 14,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_004",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "lower_left_vent_panel",
+        "unibody_insulator"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        161,
+        46
+      ],
+      "end": 14,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_005",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "mobo_io_shield_left",
+        "unibody_deck"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        161,
+        71
+      ],
+      "end": 14,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_006",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "lower_right_psu_inlet",
+        "unibody_insulator"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        24,
+        46
+      ],
+      "end": 240,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_007",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "io_shield_right",
+        "unibody_deck"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        24,
+        71
+      ],
+      "end": 240,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_008",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "lower_right_psu_inlet",
+        "unibody_insulator"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        161,
+        46
+      ],
+      "end": 240,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_009",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "隔板与侧板",
+      "parts": [
+        "io_shield_right",
+        "unibody_deck"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        161,
+        71
+      ],
+      "end": 240,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_010",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "电源原厂螺孔",
+      "parts": [
+        "psu_rear_mount_shield"
+      ],
+      "axis": "Y",
+      "entry": [
+        27,
+        186,
+        11.5
+      ],
+      "end": 181,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 178,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_011",
+      "engagement_mm": 3
+    },
+    {
+      "use": "电源原厂螺孔",
+      "parts": [
+        "psu_rear_mount_shield"
+      ],
+      "axis": "Y",
+      "entry": [
+        27,
+        186,
+        42
+      ],
+      "end": 181,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 178,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_012",
+      "engagement_mm": 3
+    },
+    {
+      "use": "电源原厂螺孔",
+      "parts": [
+        "psu_rear_mount_shield"
+      ],
+      "axis": "Y",
+      "entry": [
+        157,
+        186,
+        11.5
+      ],
+      "end": 181,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 178,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_013",
+      "engagement_mm": 3
+    },
+    {
+      "use": "电源原厂螺孔",
+      "parts": [
+        "psu_rear_mount_shield"
+      ],
+      "axis": "Y",
+      "entry": [
+        157,
+        186,
+        42
+      ],
+      "end": 181,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 178,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_014",
+      "engagement_mm": 3
+    },
+    {
+      "use": "6015 罩与压条",
+      "parts": [
+        "fan_6015_grille",
+        "rear_6015",
+        "fan_clamp"
+      ],
+      "axis": "Y",
+      "entry": [
+        198,
+        188.2,
+        58.5
+      ],
+      "end": 162,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 176.2,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 180.1,
+      "pocket": 4.2,
+      "id": "M3_015",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "6015 罩与压条",
+      "parts": [
+        "fan_6015_grille",
+        "rear_6015",
+        "fan_clamp"
+      ],
+      "axis": "Y",
+      "entry": [
+        227,
+        188.2,
+        58.5
+      ],
+      "end": 162,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 176.2,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 180.1,
+      "pocket": 4.2,
+      "id": "M3_016",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "6015 罩与压条",
+      "parts": [
+        "fan_6015_grille",
+        "rear_6015",
+        "fan_clamp"
+      ],
+      "axis": "Y",
+      "entry": [
+        198,
+        188.2,
+        125.4
+      ],
+      "end": 162,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 176.2,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 180.1,
+      "pocket": 4.2,
+      "id": "M3_017",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "6015 罩与压条",
+      "parts": [
+        "fan_6015_grille",
+        "rear_6015",
+        "fan_clamp"
+      ],
+      "axis": "Y",
+      "entry": [
+        227,
+        188.2,
+        125.4
+      ],
+      "end": 162,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 176.2,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 180.1,
+      "pocket": 4.2,
+      "id": "M3_018",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "lower_left_vent_panel",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        11.5,
+        18
+      ],
+      "end": 16,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_019",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "mobo_io_shield_left",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        11.5,
+        61
+      ],
+      "end": 16,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_020",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "gpu_pcie_bracket_shield",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        11.5,
+        99
+      ],
+      "end": 16,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_021",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "unibody_front",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        9.5,
+        0,
+        32
+      ],
+      "end": 18,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_022",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "unibody_front",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        9.5,
+        0,
+        70
+      ],
+      "end": 18,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_023",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "unibody_front",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        9.5,
+        0,
+        110
+      ],
+      "end": 18,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_024",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "脚垫与底板",
+      "parts": [
+        "foot_LF",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        9.5,
+        11.5,
+        -3
+      ],
+      "end": 9,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 9,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 5.1,
+      "pocket": 4.2,
+      "id": "M3_025",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖",
+      "parts": [
+        "unibody_lid",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        9.5,
+        11.5,
+        132
+      ],
+      "end": 120,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_026",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "lower_left_vent_panel",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        174.5,
+        18
+      ],
+      "end": 16,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_027",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "mobo_io_shield_left",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        174.5,
+        61
+      ],
+      "end": 16,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_028",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "gpu_pcie_bracket_shield",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        0,
+        174.5,
+        99
+      ],
+      "end": 16,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_029",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "psu_rear_mount_shield",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        9.5,
+        186,
+        32
+      ],
+      "end": 168,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_030",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "mobo_rear_exhaust_shield",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        9.5,
+        186,
+        70
+      ],
+      "end": 168,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_031",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "rear_vent_beam",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        9.5,
+        186,
+        110
+      ],
+      "end": 168,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_032",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "脚垫与底板",
+      "parts": [
+        "foot_LB",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        9.5,
+        174.5,
+        -3
+      ],
+      "end": 9,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 9,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 5.1,
+      "pocket": 4.2,
+      "id": "M3_033",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖",
+      "parts": [
+        "unibody_lid",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        9.5,
+        174.5,
+        132
+      ],
+      "end": 120,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_034",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "lower_right_psu_inlet",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        11.5,
+        18
+      ],
+      "end": 238,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_035",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "io_shield_right",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        11.5,
+        61
+      ],
+      "end": 238,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_036",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "upper_right_exhaust",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        11.5,
+        99
+      ],
+      "end": 238,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_037",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "unibody_front",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        244.5,
+        0,
+        32
+      ],
+      "end": 18,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_038",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "unibody_front",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        244.5,
+        0,
+        70
+      ],
+      "end": 18,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_039",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "unibody_front",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        244.5,
+        0,
+        110
+      ],
+      "end": 18,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 12,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 8.1,
+      "pocket": 4.2,
+      "id": "M3_040",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "脚垫与底板",
+      "parts": [
+        "foot_RF",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        244.5,
+        11.5,
+        -3
+      ],
+      "end": 9,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 9,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 5.1,
+      "pocket": 4.2,
+      "id": "M3_041",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖",
+      "parts": [
+        "unibody_lid",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        244.5,
+        11.5,
+        132
+      ],
+      "end": 120,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_042",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "lower_right_psu_inlet",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        174.5,
+        18
+      ],
+      "end": 238,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_043",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "io_shield_right",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        174.5,
+        61
+      ],
+      "end": 238,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_044",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "侧板与角柱",
+      "parts": [
+        "upper_right_exhaust",
+        "unibody_base_tub"
+      ],
+      "axis": "X",
+      "entry": [
+        254,
+        174.5,
+        99
+      ],
+      "end": 238,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 242,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 245.9,
+      "pocket": 4.2,
+      "id": "M3_045",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "rear_service",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        244.5,
+        186,
+        32
+      ],
+      "end": 168,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_046",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "rear_6015",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        244.5,
+        186,
+        70
+      ],
+      "end": 168,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_047",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "前后板与角柱",
+      "parts": [
+        "rear_6015",
+        "unibody_base_tub"
+      ],
+      "axis": "Y",
+      "entry": [
+        244.5,
+        186,
+        110
+      ],
+      "end": 168,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_048",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "脚垫与底板",
+      "parts": [
+        "foot_RB",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        244.5,
+        174.5,
+        -3
+      ],
+      "end": 9,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 9,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 5.1,
+      "pocket": 4.2,
+      "id": "M3_049",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖",
+      "parts": [
+        "unibody_lid",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        244.5,
+        174.5,
+        132
+      ],
+      "end": 120,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": true,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_050",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "后挡板与中柱",
+      "parts": [
+        "psu_rear_mount_shield",
+        "rear_spine"
+      ],
+      "axis": "Y",
+      "entry": [
+        171.6,
+        186,
+        26
+      ],
+      "end": 169,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_051",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "后挡板与中柱",
+      "parts": [
+        "mobo_rear_exhaust_shield",
+        "rear_spine"
+      ],
+      "axis": "Y",
+      "entry": [
+        159.3,
+        186,
+        68
+      ],
+      "end": 169,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_052",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "后挡板与中柱",
+      "parts": [
+        "rear_vent_beam",
+        "rear_spine"
+      ],
+      "axis": "Y",
+      "entry": [
+        159.3,
+        186,
+        112
+      ],
+      "end": 169,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_053",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "后挡板与中柱",
+      "parts": [
+        "rear_service",
+        "rear_spine"
+      ],
+      "axis": "Y",
+      "entry": [
+        185.9,
+        186,
+        26
+      ],
+      "end": 169,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_054",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "后挡板与中柱",
+      "parts": [
+        "rear_6015",
+        "rear_spine"
+      ],
+      "axis": "Y",
+      "entry": [
+        173.60000000000002,
+        186,
+        68
+      ],
+      "end": 169,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_055",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "后挡板与中柱",
+      "parts": [
+        "rear_6015",
+        "rear_spine"
+      ],
+      "axis": "Y",
+      "entry": [
+        173.60000000000002,
+        186,
+        112
+      ],
+      "end": 169,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 174,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 177.9,
+      "pocket": 4.2,
+      "id": "M3_056",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖与横梁",
+      "parts": [
+        "unibody_lid",
+        "unibody_front"
+      ],
+      "axis": "Z",
+      "entry": [
+        75,
+        11,
+        132
+      ],
+      "end": 114,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_057",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖与横梁",
+      "parts": [
+        "unibody_lid",
+        "unibody_front"
+      ],
+      "axis": "Z",
+      "entry": [
+        155,
+        11,
+        132
+      ],
+      "end": 114,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_058",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖与横梁",
+      "parts": [
+        "unibody_lid",
+        "rear_vent_beam"
+      ],
+      "axis": "Z",
+      "entry": [
+        52,
+        175,
+        132
+      ],
+      "end": 114,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_059",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "顶盖与横梁",
+      "parts": [
+        "unibody_lid",
+        "rear_vent_beam"
+      ],
+      "axis": "Z",
+      "entry": [
+        100.80000000000001,
+        175,
+        132
+      ],
+      "end": 114,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 120,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 123.9,
+      "pocket": 4.2,
+      "id": "M3_060",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "托盘前耳",
+      "parts": [
+        "unibody_front",
+        "sata_caddy"
+      ],
+      "axis": "Y",
+      "entry": [
+        34,
+        14,
+        22.8
+      ],
+      "end": 30,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 26,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 22.1,
+      "pocket": 4.2,
+      "id": "M3_061",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "托盘前耳",
+      "parts": [
+        "unibody_front",
+        "sata_caddy"
+      ],
+      "axis": "Y",
+      "entry": [
+        100,
+        14,
+        22.8
+      ],
+      "end": 30,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 26,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 22.1,
+      "pocket": 4.2,
+      "id": "M3_062",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "硬盘底固",
+      "parts": [
+        "sata_caddy"
+      ],
+      "axis": "Z",
+      "entry": [
+        54,
+        25.14,
+        22.5
+      ],
+      "end": 27.5,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 30.5,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_063",
+      "engagement_mm": 3.0
+    },
+    {
+      "use": "硬盘底固",
+      "parts": [
+        "sata_caddy"
+      ],
+      "axis": "Z",
+      "entry": [
+        54,
+        86.86,
+        22.5
+      ],
+      "end": 27.5,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 30.5,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_064",
+      "engagement_mm": 3.0
+    },
+    {
+      "use": "硬盘底固",
+      "parts": [
+        "sata_caddy"
+      ],
+      "axis": "Z",
+      "entry": [
+        130.6,
+        25.14,
+        22.5
+      ],
+      "end": 27.5,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 30.5,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_065",
+      "engagement_mm": 3.0
+    },
+    {
+      "use": "硬盘底固",
+      "parts": [
+        "sata_caddy"
+      ],
+      "axis": "Z",
+      "entry": [
+        130.6,
+        86.86,
+        22.5
+      ],
+      "end": 27.5,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": false,
+      "tip": 30.5,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "id": "M3_066",
+      "engagement_mm": 3.0
+    },
+    {
+      "use": "U 压条",
+      "parts": [
+        "psu_clamp_bar",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        9,
+        123,
+        8
+      ],
+      "end": 0,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": -4,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 2,
+      "pocket": 4.2,
+      "id": "M3_067",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "U 压条",
+      "parts": [
+        "psu_clamp_bar",
+        "unibody_base_tub"
+      ],
+      "axis": "Z",
+      "entry": [
+        175,
+        123,
+        8
+      ],
+      "end": 0,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": -4,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 2,
+      "pocket": 4.2,
+      "id": "M3_068",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "转接立架",
+      "parts": [
+        "riser_mount_plate",
+        "unibody_deck"
+      ],
+      "axis": "Z",
+      "entry": [
+        22,
+        12,
+        85.2
+      ],
+      "end": 76,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 73.2,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 77.10000000000001,
+      "pocket": 4.2,
+      "id": "M3_069",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "转接立架",
+      "parts": [
+        "riser_mount_plate",
+        "unibody_deck"
+      ],
+      "axis": "Z",
+      "entry": [
+        99,
+        12,
+        85.2
+      ],
+      "end": 76,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 73.2,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 77.10000000000001,
+      "pocket": 4.2,
+      "id": "M3_070",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "转接立架",
+      "parts": [
+        "riser_mount_plate",
+        "unibody_deck"
+      ],
+      "axis": "Z",
+      "entry": [
+        159,
+        12,
+        85.2
+      ],
+      "end": 76,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 73.2,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 77.10000000000001,
+      "pocket": 4.2,
+      "id": "M3_071",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "转接板滑块",
+      "parts": [
+        "riser_washer_32",
+        "riser_mount_plate",
+        "riser_slider_32"
+      ],
+      "axis": "Y",
+      "entry": [
+        32,
+        27.6,
+        87.5
+      ],
+      "end": 15.5,
+      "length": 12,
+      "head": "沉头",
+      "nut": true,
+      "tip": 15.600000000000001,
+      "head_dh": [
+        6.0,
+        1.5
+      ],
+      "sidefeed": false,
+      "nut_seat": 19.5,
+      "pocket": 4.2,
+      "id": "M3_072",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "转接板滑块",
+      "parts": [
+        "riser_washer_148",
+        "riser_mount_plate",
+        "riser_slider_148"
+      ],
+      "axis": "Y",
+      "entry": [
+        148,
+        27.6,
+        87.5
+      ],
+      "end": 15.5,
+      "length": 12,
+      "head": "沉头",
+      "nut": true,
+      "tip": 15.600000000000001,
+      "head_dh": [
+        6.0,
+        1.5
+      ],
+      "sidefeed": false,
+      "nut_seat": 19.5,
+      "pocket": 4.2,
+      "id": "M3_073",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "尾撑",
+      "parts": [
+        "tail_slide",
+        "unibody_deck",
+        "gpu_tail_support"
+      ],
+      "axis": "Z",
+      "entry": [
+        244.5,
+        87,
+        74
+      ],
+      "end": 96,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 86,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 82.1,
+      "pocket": 4.2,
+      "id": "M3_074",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "尾撑",
+      "parts": [
+        "tail_slide",
+        "unibody_deck",
+        "gpu_tail_support"
+      ],
+      "axis": "Z",
+      "entry": [
+        244.5,
+        107,
+        74
+      ],
+      "end": 96,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 86,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 82.1,
+      "pocket": 4.2,
+      "id": "M3_075",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "IO 四柱与小板",
+      "parts": [
+        "io_board_bracket",
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        222,
+        27,
+        59.8
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 47.8,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 52.599999999999994,
+      "pocket": 4.2,
+      "id": "M3_076",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "IO 四柱与小板",
+      "parts": [
+        "io_board_bracket",
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        234,
+        27,
+        59.8
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 47.8,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 52.599999999999994,
+      "pocket": 4.2,
+      "id": "M3_077",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "IO 四柱与小板",
+      "parts": [
+        "io_board_bracket",
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        222,
+        88,
+        59.8
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 47.8,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 52.599999999999994,
+      "pocket": 4.2,
+      "id": "M3_078",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "IO 四柱与小板",
+      "parts": [
+        "io_washer",
+        "io_board_bracket",
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        234,
+        88,
+        61.4
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "沉头",
+      "nut": true,
+      "tip": 49.4,
+      "head_dh": [
+        6.0,
+        1.5
+      ],
+      "sidefeed": false,
+      "nut_seat": 53.3,
+      "pocket": 4.2,
+      "id": "M3_079",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "FPC 夹",
+      "parts": [
+        "fpc_clamp",
+        "io_board_bracket",
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        199.5,
+        42,
+        61.3
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 49.3,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 53.199999999999996,
+      "pocket": 4.2,
+      "id": "M3_080",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "FPC 夹",
+      "parts": [
+        "fpc_clamp",
+        "io_board_bracket",
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        199.5,
+        67,
+        61.3
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 49.3,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 53.199999999999996,
+      "pocket": 4.2,
+      "id": "M3_081",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "主板固定",
+      "parts": [
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        22,
+        51,
+        59.8
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 47.8,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 52.599999999999994,
+      "pocket": 4.2,
+      "id": "M3_082",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "主板固定",
+      "parts": [
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        178,
+        24,
+        59.8
+      ],
+      "end": 51,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": true,
+      "tip": 51.8,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 55.699999999999996,
+      "pocket": 4.2,
+      "id": "M3_083",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "主板固定",
+      "parts": [
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        17,
+        155,
+        59.8
+      ],
+      "end": 51,
+      "length": 8,
+      "head": "圆柱头",
+      "nut": true,
+      "tip": 51.8,
+      "head_dh": [
+        5.5,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 55.699999999999996,
+      "pocket": 4.2,
+      "id": "M3_084",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "主板固定",
+      "parts": [
+        "unibody_insulator"
+      ],
+      "axis": "Z",
+      "entry": [
+        158,
+        157,
+        59.8
+      ],
+      "end": 51,
+      "length": 12,
+      "head": "扁平头",
+      "nut": true,
+      "tip": 47.8,
+      "head_dh": [
+        10.0,
+        3.0
+      ],
+      "sidefeed": false,
+      "nut_seat": 52.599999999999994,
+      "pocket": 4.2,
+      "id": "M3_085",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "导罩与层板",
+      "parts": [
+        "unibody_deck",
+        "duct"
+      ],
+      "axis": "Z",
+      "entry": [
+        50,
+        104,
+        79.2
+      ],
+      "end": 66.8,
+      "length": 12,
+      "head": "沉头",
+      "nut": true,
+      "tip": 67.2,
+      "head_dh": [
+        6.0,
+        1.5
+      ],
+      "sidefeed": false,
+      "nut_seat": 71.10000000000001,
+      "pocket": 4.2,
+      "id": "M3_086",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "导罩与层板",
+      "parts": [
+        "unibody_deck",
+        "duct"
+      ],
+      "axis": "Z",
+      "entry": [
+        105,
+        150,
+        79.2
+      ],
+      "end": 66.8,
+      "length": 12,
+      "head": "沉头",
+      "nut": true,
+      "tip": 67.2,
+      "head_dh": [
+        6.0,
+        1.5
+      ],
+      "sidefeed": false,
+      "nut_seat": 71.10000000000001,
+      "pocket": 4.2,
+      "id": "M3_087",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "导罩与层板",
+      "parts": [
+        "unibody_deck",
+        "duct"
+      ],
+      "axis": "Z",
+      "entry": [
+        152,
+        119,
+        79.2
+      ],
+      "end": 66.8,
+      "length": 12,
+      "head": "沉头",
+      "nut": true,
+      "tip": 67.2,
+      "head_dh": [
+        6.0,
+        1.5
+      ],
+      "sidefeed": false,
+      "nut_seat": 71.10000000000001,
+      "pocket": 4.2,
+      "id": "M3_088",
+      "engagement_mm": 3.6
+    },
+    {
+      "use": "导罩与层板",
+      "parts": [
+        "unibody_deck",
+        "duct"
+      ],
+      "axis": "Z",
+      "entry": [
+        229,
+        145,
+        79.2
+      ],
+      "end": 66.8,
+      "length": 12,
+      "head": "沉头",
+      "nut": true,
+      "tip": 67.2,
+      "head_dh": [
+        6.0,
+        1.5
+      ],
+      "sidefeed": false,
+      "nut_seat": 71.10000000000001,
+      "pocket": 4.2,
+      "id": "M3_089",
+      "engagement_mm": 3.6
+    }
+  ],
+  "BOM": [
+    {
+      "head": "圆柱头",
+      "length": 8,
+      "count": 12
+    },
+    {
+      "head": "扁平头",
+      "length": 12,
+      "count": 70
+    },
+    {
+      "head": "沉头",
+      "length": 12,
+      "count": 7
+    }
+  ],
+  "seam_audit": {
+    "scope": "all coplanar exterior heads on the six case faces",
+    "min_head_gap_mm": 4.3,
+    "min_center_mm": 14.3,
+    "nearest": {
+      "ids": [
+        "M3_051",
+        "M3_054"
+      ],
+      "centers_mm": 14.3,
+      "gap_mm": 4.3
+    },
+    "seams": {}
+  },
+  "vent_areas_mm2": {
+    "lower_left_vent_panel": 1390.5039,
+    "lower_right_psu_inlet": 1251.4535,
+    "upper_right_exhaust": 3540.5404,
+    "io_shield_right": 167.227,
+    "floor": 2451.2199,
+    "lid": 15457.4449,
+    "front_lower": 1420.6582,
+    "front_upper": 2095.6161,
+    "gpu_rear": 2374.5224,
+    "cpu_rear": 952.0,
+    "psu_rear": 1256.6371,
+    "rear_6015": 2463.0086,
+    "fan_6015_grille": 1861.6666,
+    "fan_6015_blank_cover": 1149.5968
+  },
+  "fan_open_ratio": 0.7558506291857852,
+  "cable_tie_anchor": [
+    {
+      "x": [
+        182,
+        188
+      ],
+      "z": 56.5,
+      "slot": [
+        2.4,
+        5.4
+      ]
+    },
+    {
+      "x": [
+        182,
+        188
+      ],
+      "z": 126.6,
+      "slot": [
+        2.4,
+        5.4
+      ]
+    }
+  ],
+  "interference": {
+    "powered": {
+      "tested_pairs": 63903,
+      "new_brep_pairs": 1147,
+      "max_interference_mm3": 0.0,
+      "omitted": [
+        "fan_6015_blank_cover"
+      ]
+    },
+    "passive": {
+      "tested_pairs": 63190,
+      "new_brep_pairs": 6,
+      "max_interference_mm3": 0.0,
+      "omitted": [
+        "fan_6015_grille",
+        "storage_extractor",
+        "storage_fan_6015"
+      ]
+    },
+    "unique_pairs": 64258,
+    "nonzero_mm3": {}
+  },
+  "max_interference_mm3": 0.0,
+  "sata_extraction_mm3": {
+    "mobo_io_shield_left": 0,
+    "gpu_pcie_bracket_shield": 0,
+    "lower_right_psu_inlet": 0,
+    "io_shield_right": 0,
+    "upper_right_exhaust": 0,
+    "psu_rear_mount_shield": 0,
+    "mobo_rear_exhaust_shield": 0,
+    "rear_service": 0,
+    "rear_6015": 0,
+    "foot_LF": 0,
+    "foot_LB": 0,
+    "foot_RF": 0,
+    "foot_RB": 0,
+    "rear_spine": 0,
+    "psu_clamp_bar": 0,
+    "riser_mount_plate": 0,
+    "riser_slider_32": 0,
+    "riser_washer_32": 0,
+    "riser_slider_148": 0,
+    "riser_washer_148": 0,
+    "gpu_tail_support": 0,
+    "io_board_bracket": 0,
+    "io_washer": 0,
+    "fpc_clamp": 0,
+    "fan_6015_grille": 0,
+    "fan_6015_blank_cover": 0,
+    "unibody_base_tub": 0,
+    "unibody_lid": 0,
+    "unibody_insulator": 0,
+    "unibody_deck": 0,
+    "unibody_front": 0,
+    "rear_vent_beam": 0,
+    "duct": 0,
+    "tail_slide": 0,
+    "fan_clamp": 0,
+    "mobo_GD15A": 0,
+    "mobo_daughter": 0,
+    "mobo_fpc": 0,
+    "mobo_edge0": 0,
+    "mobo_insert0": 0,
+    "mobo_edge1": 0,
+    "mobo_insert1": 0,
+    "mobo_edge2": 0,
+    "mobo_insert2": 0,
+    "mobo_edge3": 0,
+    "mobo_insert3": 0,
+    "mobo_io0": 0,
+    "mobo_tongue0": 0,
+    "mobo_io1": 0,
+    "mobo_tongue1": 0,
+    "mobo_audio": 0,
+    "mobo_barrel": 0,
+    "mobo_cpu": 0,
+    "mobo_spreader": 0,
+    "mobo_heatpipe": 0,
+    "mobo_fins": 0,
+    "mobo_blower": 0,
+    "mobo_impeller": 0,
+    "mobo_hub": 0,
+    "mobo_dimm0": 0,
+    "mobo_ram0": 0,
+    "mobo_edge_gold0": 0,
+    "mobo_socket0": 0,
+    "mobo_dimm1": 0,
+    "mobo_ram1": 0,
+    "mobo_edge_gold1": 0,
+    "mobo_socket1": 0,
+    "mobo_ssd_pad": 0,
+    "mobo_headers": 0,
+    "mobo_controllers": 0,
+    "mobo_passives": 0,
+    "mobo_io_chip": 0,
+    "gpu_bracket": 0,
+    "gpu_DP_HDMI": 0,
+    "gpu_contacts": 0,
+    "gpu_pcb": 0,
+    "gpu_backplate": 0,
+    "gpu_edge": 0,
+    "gpu_sink": 0,
+    "gpu_pipes": 0,
+    "gpu_shroud": 0,
+    "gpu_fans": 0,
+    "gpu_hub": 0,
+    "gpu_rings": 0,
+    "gpu_power8": 0,
+    "riser_board": 0,
+    "riser_x16": 0,
+    "riser_latch": 0,
+    "riser_power4": 0,
+    "riser_caps": 0,
+    "riser_ribbon": 0,
+    "riser_stripe": 0,
+    "riser_M2": 0,
+    "storage_flex_1U": 0,
+    "storage_C14": 0,
+    "storage_pins": 0,
+    "storage_grill": 0,
+    "storage_rotor": 0,
+    "storage_battery": 0,
+    "storage_label": 0,
+    "storage_fan_6015": 0,
+    "storage_extractor": 0,
+    "M3_001": 0,
+    "M3_001_nut0": 0,
+    "M3_001_nut1": 0,
+    "M3_002": 0,
+    "M3_002_nut0": 0,
+    "M3_002_nut1": 0,
+    "M3_004": 0,
+    "M3_004_nut0": 0,
+    "M3_004_nut1": 0,
+    "M3_006": 0,
+    "M3_006_nut0": 0,
+    "M3_006_nut1": 0,
+    "M3_007": 0,
+    "M3_007_nut0": 0,
+    "M3_007_nut1": 0,
+    "M3_008": 0,
+    "M3_008_nut0": 0,
+    "M3_008_nut1": 0,
+    "M3_009": 0,
+    "M3_009_nut0": 0,
+    "M3_009_nut1": 0,
+    "M3_010": 0,
+    "M3_010_nut0": 0,
+    "M3_010_nut1": 0,
+    "M3_011": 0,
+    "M3_012": 0,
+    "M3_013": 0,
+    "M3_014": 0,
+    "M3_015": 0,
+    "M3_015_nut0": 0,
+    "M3_015_nut1": 0,
+    "M3_016": 0,
+    "M3_016_nut0": 0,
+    "M3_016_nut1": 0,
+    "M3_017": 0,
+    "M3_017_nut0": 0,
+    "M3_017_nut1": 0,
+    "M3_018": 0,
+    "M3_018_nut0": 0,
+    "M3_018_nut1": 0,
+    "M3_020": 0,
+    "M3_020_nut0": 0,
+    "M3_020_nut1": 0,
+    "M3_021": 0,
+    "M3_021_nut0": 0,
+    "M3_021_nut1": 0,
+    "M3_022": 0,
+    "M3_022_nut0": 0,
+    "M3_022_nut1": 0,
+    "M3_023": 0,
+    "M3_023_nut0": 0,
+    "M3_023_nut1": 0,
+    "M3_024": 0,
+    "M3_024_nut0": 0,
+    "M3_024_nut1": 0,
+    "M3_025": 0,
+    "M3_025_nut0": 0,
+    "M3_025_nut1": 0,
+    "M3_026": 0,
+    "M3_026_nut0": 0,
+    "M3_026_nut1": 0,
+    "M3_028": 0,
+    "M3_028_nut0": 0,
+    "M3_028_nut1": 0,
+    "M3_029": 0,
+    "M3_029_nut0": 0,
+    "M3_029_nut1": 0,
+    "M3_030": 0,
+    "M3_030_nut0": 0,
+    "M3_030_nut1": 0,
+    "M3_031": 0,
+    "M3_031_nut0": 0,
+    "M3_031_nut1": 0,
+    "M3_032": 0,
+    "M3_032_nut0": 0,
+    "M3_032_nut1": 0,
+    "M3_033": 0,
+    "M3_033_nut0": 0,
+    "M3_033_nut1": 0,
+    "M3_034": 0,
+    "M3_034_nut0": 0,
+    "M3_034_nut1": 0,
+    "M3_035": 0,
+    "M3_035_nut0": 0,
+    "M3_035_nut1": 0,
+    "M3_036": 0,
+    "M3_036_nut0": 0,
+    "M3_036_nut1": 0,
+    "M3_037": 0,
+    "M3_037_nut0": 0,
+    "M3_037_nut1": 0,
+    "M3_038": 0,
+    "M3_038_nut0": 0,
+    "M3_038_nut1": 0,
+    "M3_039": 0,
+    "M3_039_nut0": 0,
+    "M3_039_nut1": 0,
+    "M3_040": 0,
+    "M3_040_nut0": 0,
+    "M3_040_nut1": 0,
+    "M3_041": 0,
+    "M3_041_nut0": 0,
+    "M3_041_nut1": 0,
+    "M3_042": 0,
+    "M3_042_nut0": 0,
+    "M3_042_nut1": 0,
+    "M3_043": 0,
+    "M3_043_nut0": 0,
+    "M3_043_nut1": 0,
+    "M3_044": 0,
+    "M3_044_nut0": 0,
+    "M3_044_nut1": 0,
+    "M3_045": 0,
+    "M3_045_nut0": 0,
+    "M3_045_nut1": 0,
+    "M3_046": 0,
+    "M3_046_nut0": 0,
+    "M3_046_nut1": 0,
+    "M3_047": 0,
+    "M3_047_nut0": 0,
+    "M3_047_nut1": 0,
+    "M3_048": 0,
+    "M3_048_nut0": 0,
+    "M3_048_nut1": 0,
+    "M3_049": 0,
+    "M3_049_nut0": 0,
+    "M3_049_nut1": 0,
+    "M3_050": 0,
+    "M3_050_nut0": 0,
+    "M3_050_nut1": 0,
+    "M3_051": 0,
+    "M3_051_nut0": 0,
+    "M3_051_nut1": 0,
+    "M3_052": 0,
+    "M3_052_nut0": 0,
+    "M3_052_nut1": 0,
+    "M3_053": 0,
+    "M3_053_nut0": 0,
+    "M3_053_nut1": 0,
+    "M3_054": 0,
+    "M3_054_nut0": 0,
+    "M3_054_nut1": 0,
+    "M3_055": 0,
+    "M3_055_nut0": 0,
+    "M3_055_nut1": 0,
+    "M3_056": 0,
+    "M3_056_nut0": 0,
+    "M3_056_nut1": 0,
+    "M3_057": 0,
+    "M3_057_nut0": 0,
+    "M3_057_nut1": 0,
+    "M3_058": 0,
+    "M3_058_nut0": 0,
+    "M3_058_nut1": 0,
+    "M3_059": 0,
+    "M3_059_nut0": 0,
+    "M3_059_nut1": 0,
+    "M3_060": 0,
+    "M3_060_nut0": 0,
+    "M3_060_nut1": 0,
+    "M3_067": 0,
+    "M3_067_nut0": 0,
+    "M3_067_nut1": 0,
+    "M3_068": 0,
+    "M3_068_nut0": 0,
+    "M3_068_nut1": 0,
+    "M3_069": 0,
+    "M3_069_nut0": 0,
+    "M3_069_nut1": 0,
+    "M3_070": 0,
+    "M3_070_nut0": 0,
+    "M3_070_nut1": 0,
+    "M3_071": 0,
+    "M3_071_nut0": 0,
+    "M3_071_nut1": 0,
+    "M3_072": 0,
+    "M3_072_nut0": 0,
+    "M3_072_nut1": 0,
+    "M3_073": 0,
+    "M3_073_nut0": 0,
+    "M3_073_nut1": 0,
+    "M3_074": 0,
+    "M3_074_nut0": 0,
+    "M3_074_nut1": 0,
+    "M3_075": 0,
+    "M3_075_nut0": 0,
+    "M3_075_nut1": 0,
+    "M3_076": 0,
+    "M3_076_nut0": 0,
+    "M3_076_nut1": 0,
+    "M3_077": 0,
+    "M3_077_nut0": 0,
+    "M3_077_nut1": 0,
+    "M3_078": 0,
+    "M3_078_nut0": 0,
+    "M3_078_nut1": 0,
+    "M3_079": 0,
+    "M3_079_nut0": 0,
+    "M3_079_nut1": 0,
+    "M3_080": 0,
+    "M3_080_nut0": 0,
+    "M3_080_nut1": 0,
+    "M3_081": 0,
+    "M3_081_nut0": 0,
+    "M3_081_nut1": 0,
+    "M3_082": 0,
+    "M3_082_nut0": 0,
+    "M3_082_nut1": 0,
+    "M3_083": 0,
+    "M3_083_nut0": 0,
+    "M3_083_nut1": 0,
+    "M3_084": 0,
+    "M3_084_nut0": 0,
+    "M3_084_nut1": 0,
+    "M3_085": 0,
+    "M3_085_nut0": 0,
+    "M3_085_nut1": 0,
+    "M3_086": 0,
+    "M3_086_nut0": 0,
+    "M3_086_nut1": 0,
+    "M3_087": 0,
+    "M3_087_nut0": 0,
+    "M3_087_nut1": 0,
+    "M3_088": 0,
+    "M3_088_nut0": 0,
+    "M3_088_nut1": 0,
+    "M3_089": 0,
+    "M3_089_nut0": 0,
+    "M3_089_nut1": 0
+  },
+  "limit_mm": 256,
+  "reference_models": {
+    "unibody_shell_only.glb": 36,
+    "unibody_with_hardware.glb": 358,
+    "unibody_assembly.step": 888
+  },
+  "labels": {
+    "lower_left_vent_panel": "电池对流",
+    "mobo_io_shield_left": "整片主板接口",
+    "gpu_pcie_bracket_shield": "双槽 PCIe 整片与耳座",
+    "lower_right_psu_inlet": "电源补风",
+    "io_shield_right": "小板接口与冷风口",
+    "upper_right_exhaust": "显卡侧排",
+    "psu_rear_mount_shield": "1U 整片后挡板",
+    "mobo_rear_exhaust_shield": "DC、散热鳍片、天线整片",
+    "rear_service": "下仓检修盖",
+    "rear_6015": "60×60×15 后抽风",
+    "foot_LF": "脚垫",
+    "foot_LB": "脚垫",
+    "foot_RF": "脚垫",
+    "foot_RB": "脚垫",
+    "rear_spine": "错位后中柱",
+    "sata_caddy": "2.5 英寸托盘 · 开口朝上",
+    "psu_clamp_bar": "一体 U 压条",
+    "riser_mount_plate": "转接板立架与滑槽",
+    "riser_slider_32": "滑槽防转螺母座",
+    "riser_washer_32": "转接板沉头垫片",
+    "riser_slider_148": "滑槽防转螺母座",
+    "riser_washer_148": "转接板沉头垫片",
+    "gpu_tail_support": "显卡防垂 · 41 mm 行程",
+    "io_board_bracket": "右侧 IO 托架与四柱",
+    "io_washer": "小板沉头垫片",
+    "fpc_clamp": "FPC 压线桥",
+    "fan_6015_grille": "6015 蜂窝防指罩",
+    "fan_6015_blank_cover": "无风扇细缝通风盖",
+    "unibody_base_tub": "R4 底壳、四柱与隔仓墙",
+    "unibody_lid": "R4 蜂窝盖",
+    "unibody_insulator": "隔热中板",
+    "unibody_deck": "显卡层板",
+    "unibody_front": "R4 前板与上梁",
+    "rear_vent_beam": "后排风板与上梁",
+    "duct": "一体导风罩",
+    "tail_slide": "尾撑滑座",
+    "fan_clamp": "风扇压框"
+  },
+  "parts": {
+    "lower_left_vent_panel": {
+      "parts": [
+        "lower_left_vent_panel"
+      ],
+      "up": [
+        "X"
+      ],
+      "color": "黄",
+      "size_mm": [
+        175.8,
+        47.7,
+        3.0
+      ],
+      "triangles": 4020,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 20870.76
+    },
+    "mobo_io_shield_left": {
+      "parts": [
+        "mobo_io_shield_left"
+      ],
+      "up": [
+        "X"
+      ],
+      "color": "黄",
+      "size_mm": [
+        175.8,
+        24.8,
+        3.0
+      ],
+      "triangles": 1720,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 10757.25
+    },
+    "gpu_pcie_bracket_shield": {
+      "parts": [
+        "gpu_pcie_bracket_shield"
+      ],
+      "up": [
+        "X"
+      ],
+      "color": "黄",
+      "size_mm": [
+        175.8,
+        52.7,
+        16.0
+      ],
+      "triangles": 1764,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 17405.686
+    },
+    "lower_right_psu_inlet": {
+      "parts": [
+        "lower_right_psu_inlet"
+      ],
+      "up": [
+        "-X"
+      ],
+      "color": "黄",
+      "size_mm": [
+        175.8,
+        47.7,
+        3.0
+      ],
+      "triangles": 3728,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 21287.866
+    },
+    "io_shield_right": {
+      "parts": [
+        "io_shield_right"
+      ],
+      "up": [
+        "-X"
+      ],
+      "color": "黄",
+      "size_mm": [
+        175.8,
+        24.8,
+        3.0
+      ],
+      "triangles": 3184,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 11718.852
+    },
+    "upper_right_exhaust": {
+      "parts": [
+        "upper_right_exhaust"
+      ],
+      "up": [
+        "-X"
+      ],
+      "color": "黄",
+      "size_mm": [
+        175.8,
+        52.7,
+        3.0
+      ],
+      "triangles": 5812,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 17116.106
+    },
+    "psu_rear_mount_shield": {
+      "parts": [
+        "psu_rear_mount_shield"
+      ],
+      "up": [
+        "-Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        175.9,
+        47.7,
+        5.0
+      ],
+      "triangles": 2084,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 30214.761
+    },
+    "mobo_rear_exhaust_shield": {
+      "parts": [
+        "mobo_rear_exhaust_shield"
+      ],
+      "up": [
+        "-Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        167.4,
+        24.8,
+        5.0
+      ],
+      "triangles": 1460,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 15281.973
+    },
+    "rear_service": {
+      "parts": [
+        "rear_service"
+      ],
+      "up": [
+        "-Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        77.89999,
+        47.7,
+        5.0
+      ],
+      "triangles": 624,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 18318.444
+    },
+    "rear_6015": {
+      "parts": [
+        "rear_6015"
+      ],
+      "up": [
+        "-Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        86.39999,
+        77.7,
+        5.0
+      ],
+      "triangles": 3528,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 20389.05
+    },
+    "foot_LF": {
+      "parts": [
+        "foot_LF"
+      ],
+      "up": [
+        "-Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        14.99588,
+        14.99176,
+        6.6
+      ],
+      "triangles": 804,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 818.562
+    },
+    "foot_LB": {
+      "parts": [
+        "foot_LB"
+      ],
+      "up": [
+        "-Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        14.99588,
+        14.99176,
+        6.6
+      ],
+      "triangles": 804,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 818.562
+    },
+    "foot_RF": {
+      "parts": [
+        "foot_RF"
+      ],
+      "up": [
+        "-Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        14.99588,
+        14.99176,
+        6.6
+      ],
+      "triangles": 804,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 818.562
+    },
+    "foot_RB": {
+      "parts": [
+        "foot_RB"
+      ],
+      "up": [
+        "-Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        14.99588,
+        14.99176,
+        6.6
+      ],
+      "triangles": 804,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 818.562
+    },
+    "rear_spine": {
+      "parts": [
+        "rear_spine"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        125.60001,
+        34.8,
+        12.0
+      ],
+      "triangles": 3412,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 31808.228
+    },
+    "sata_caddy": {
+      "parts": [
+        "sata_caddy"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        133.0,
+        76.60001,
+        18.6
+      ],
+      "triangles": 6440,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 30722.965
+    },
+    "psu_clamp_bar": {
+      "parts": [
+        "psu_clamp_bar"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        176.0,
+        47.39999,
+        14.0
+      ],
+      "triangles": 588,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 11284.734
+    },
+    "riser_mount_plate": {
+      "parts": [
+        "riser_mount_plate"
+      ],
+      "up": [
+        "-Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        149.0,
+        35.0,
+        18.0
+      ],
+      "triangles": 1540,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 21351.997
+    },
+    "riser_slider_32": {
+      "parts": [
+        "riser_slider_32"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        10.0,
+        8.0,
+        6.0
+      ],
+      "triangles": 324,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 310.201
+    },
+    "riser_washer_32": {
+      "parts": [
+        "riser_washer_32"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        8.99792,
+        7.49505,
+        1.6
+      ],
+      "triangles": 740,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 64.588
+    },
+    "riser_slider_148": {
+      "parts": [
+        "riser_slider_148"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        10.0,
+        8.0,
+        6.0
+      ],
+      "triangles": 324,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 310.201
+    },
+    "riser_washer_148": {
+      "parts": [
+        "riser_washer_148"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        8.99753,
+        8.99506,
+        1.6
+      ],
+      "triangles": 808,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 75.699
+    },
+    "gpu_tail_support": {
+      "parts": [
+        "gpu_tail_support"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        32.0,
+        29.0,
+        16.8
+      ],
+      "triangles": 1156,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 4664.532
+    },
+    "io_board_bracket": {
+      "parts": [
+        "io_board_bracket"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        75.0,
+        56.5,
+        4.3
+      ],
+      "triangles": 2772,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 8781.264
+    },
+    "io_washer": {
+      "parts": [
+        "io_washer"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        7.9978,
+        7.99561,
+        1.6
+      ],
+      "triangles": 808,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 54.368
+    },
+    "fpc_clamp": {
+      "parts": [
+        "fpc_clamp"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        35.0,
+        12.0,
+        2.8
+      ],
+      "triangles": 556,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 1122.201
+    },
+    "fan_6015_grille": {
+      "parts": [
+        "fan_6015_grille"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        78.0,
+        61.0,
+        2.2
+      ],
+      "triangles": 3190,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 4192.131
+    },
+    "fan_6015_blank_cover": {
+      "parts": [
+        "fan_6015_blank_cover"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        78.0,
+        61.0,
+        2.2
+      ],
+      "triangles": 5790,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 5754.264
+    },
+    "unibody_base_tub": {
+      "parts": [
+        "unibody_base_tub"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "白",
+      "size_mm": [
+        254.0,
+        186.0,
+        128.8
+      ],
+      "triangles": 26634,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 269558.234
+    },
+    "unibody_lid": {
+      "parts": [
+        "unibody_lid"
+      ],
+      "up": [
+        "-Z"
+      ],
+      "color": "白",
+      "size_mm": [
+        254.0,
+        186.0,
+        3.2
+      ],
+      "triangles": 8116,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 101426.852
+    },
+    "unibody_insulator": {
+      "parts": [
+        "unibody_insulator"
+      ],
+      "up": [
+        "-Z"
+      ],
+      "color": "白",
+      "size_mm": [
+        248.0,
+        175.8,
+        17.2
+      ],
+      "triangles": 7034,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 137545.756
+    },
+    "unibody_deck": {
+      "parts": [
+        "unibody_deck"
+      ],
+      "up": [
+        "-Z"
+      ],
+      "color": "白",
+      "size_mm": [
+        248.0,
+        175.8,
+        13.2
+      ],
+      "triangles": 6088,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 132731.946
+    },
+    "unibody_front": {
+      "parts": [
+        "unibody_front"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "白",
+      "size_mm": [
+        254.0,
+        125.60001,
+        18.6
+      ],
+      "triangles": 18344,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 165269.647
+    },
+    "rear_vent_beam": {
+      "parts": [
+        "rear_vent_beam"
+      ],
+      "up": [
+        "-Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        167.4,
+        52.7,
+        17.0
+      ],
+      "triangles": 6732,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 54729.813
+    },
+    "duct": {
+      "parts": [
+        "duct"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        209.0,
+        84.0,
+        21.5
+      ],
+      "triangles": 4598,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 45067.975
+    },
+    "tail_slide": {
+      "parts": [
+        "tail_slide"
+      ],
+      "up": [
+        "Z"
+      ],
+      "color": "黄",
+      "size_mm": [
+        30.0,
+        10.0,
+        2.0
+      ],
+      "triangles": 588,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 541.572
+    },
+    "fan_clamp": {
+      "parts": [
+        "fan_clamp"
+      ],
+      "up": [
+        "Y"
+      ],
+      "color": "黄",
+      "size_mm": [
+        74.2,
+        60.0,
+        19.0
+      ],
+      "triangles": 2524,
+      "watertight": true,
+      "defective_edges": 0,
+      "degenerate_faces": 0,
+      "lib3mf_strict": true,
+      "warnings": 0,
+      "volume_mm3": 6950.744
+    }
+  },
+  "sha256": {
+    "parts/lower_left_vent_panel.3mf": "20b514a3ab911f3eaa82b4fee7fdd6e9aaff7dcf96bb8e5fe25f72926a2a467a",
+    "parts/lower_left_vent_panel.stl": "d8a10c720bf5c6cd983a623dbc86e543bfbd43bf6239cd34769290618d84ec87",
+    "parts/mobo_io_shield_left.3mf": "e4fb3360a4f2848d3fb2bd6f5b454a582ef62ab1e2313add06b37b506479fe60",
+    "parts/mobo_io_shield_left.stl": "7bf7f5fdf2e1325b7fa8b524cbe6123ac6deaac684dcfaba41b7f142ee0f197d",
+    "parts/gpu_pcie_bracket_shield.3mf": "e630e6c1a5650ec5701cff66e532dbd20e54cfde925d94da1f9e869ef15b1b94",
+    "parts/gpu_pcie_bracket_shield.stl": "0d7da7abee9320350c6ee8602950f07b86a253fd4342721c620d517a148fe04d",
+    "parts/lower_right_psu_inlet.3mf": "7866c0e3b4943168b5c2ec546d64210acfc4403c940ed6ad7a634c197d5c4f07",
+    "parts/lower_right_psu_inlet.stl": "0ca2547185e6d4462dbe309bf7fb262ad64195f9460a6ea87a2e59cedd394fad",
+    "parts/io_shield_right.3mf": "b0988092001bc27a3bd95380f94b58d80dc4ae0ad840dac1d79af480ed796f83",
+    "parts/io_shield_right.stl": "6918b1dcca78fb8236af66360c0497e9d9f8259645a91e6cea93f8f0463d5953",
+    "parts/upper_right_exhaust.3mf": "04d86706ce7623a7e28c590bc5989be0a8d3b87d938eb115bbe514d0d5ee4d70",
+    "parts/upper_right_exhaust.stl": "e52679919e61d83a0bc6a80d9483a93cebdf895a58322cfbf09646f549984bc0",
+    "parts/psu_rear_mount_shield.3mf": "e0ff2bd73ab88a1949982ecaf1320251e0fc798e5d2181f26c72d97889a64f1d",
+    "parts/psu_rear_mount_shield.stl": "e6d40b456cf1e72247068bfcc6ed2617bd3b58604a6ba00f9fc5a763a4277e18",
+    "parts/mobo_rear_exhaust_shield.3mf": "0b588b4cdb2c42c95fcd7a13503f1ff63f868855dadd3abb08b11c611ba8d47c",
+    "parts/mobo_rear_exhaust_shield.stl": "ef3a2c0f61ae68a8eade446fac54410ba63e182ee4986dbf13048bb54fc55c85",
+    "parts/rear_service.3mf": "5c188d21a5c5de949c3d9d555be772017bccee19d9c2dbdbd4825bcb811804dd",
+    "parts/rear_service.stl": "a334721ffa134423829020c6aeee8e62e6e8fe4fcb54fa9fb5f323498362da0e",
+    "parts/rear_6015.3mf": "8a741fad27f4cb6a745c467535ba1c96e434e3dcebb678a7d9494abebd29ba86",
+    "parts/rear_6015.stl": "81e98b1cc7d07eaee1fe7fbb2696fd9ba25487ec56f80093296659ee01394fcb",
+    "parts/foot_LF.3mf": "c7e7752f845a219223784e8e7e8a732e9e582cb1b3ac9959984d4f78e9be69b3",
+    "parts/foot_LF.stl": "cf6445c3dc94d5748bea83ecc7fc22078566d99aae4a1c682f8fc3e1139c764a",
+    "parts/foot_LB.3mf": "0badfe037f4062bef774f0e8fa4111be0f5686b99a0fe758f0fbc55c8fda85ca",
+    "parts/foot_LB.stl": "9a53a4d3bb97b967d6fd7ccf7a62c862b2849dcadd3e57474b44ea8e39f4950c",
+    "parts/foot_RF.3mf": "6b21f3af06f27c562a04ba3c211a1b1843f63c7b1e4b0dbc87f22610e79f3c96",
+    "parts/foot_RF.stl": "4637f59a7ed907d4aa482b7b18e00ab089db928970faed619761f7df9633759e",
+    "parts/foot_RB.3mf": "014a22f4d35dfb6b92c9d2229a7f733608f0006dc392708f23d996d96cc80530",
+    "parts/foot_RB.stl": "98aec97137fd1647015cf033a64880c89e8830752304cd264961e0dd3e60c342",
+    "parts/rear_spine.3mf": "95c113a8324e7a1431854b687e2f839bb2116381457dee62242b624fde07106f",
+    "parts/rear_spine.stl": "9c6eb48f6999c1629c3a43c7080ec20727b8c65ddf45649c7a2af32eb0b8ac27",
+    "parts/sata_caddy.3mf": "b90c777d4f836c0f2ed00f6df56901a97c68e113f17411dedb80c05cac83157e",
+    "parts/sata_caddy.stl": "5762eee136485a07d4f928e207242bd34a3d8a819a5bddd53cbf667b4f4ae913",
+    "parts/psu_clamp_bar.3mf": "a812d215d58757f5ff48f26cd40ff2b0b2a1758f50c5757344d1b7002f2ca342",
+    "parts/psu_clamp_bar.stl": "2978d0e57b00051fc072a7687471b107f1b4339504f9e1365563d87e8b635d4a",
+    "parts/riser_mount_plate.3mf": "a2f511156d9b732d51e3459bbddd4405d81f5948bee292029c6f194590e21bc8",
+    "parts/riser_mount_plate.stl": "8904c8926b174f69fe0ad9740d6cc54d0b8dcb3e204cfbf9c00c791bd66b72ef",
+    "parts/riser_slider_32.3mf": "bdca907c46da26707b6796aac54e1f60444d897af7961471857810bd759a2c42",
+    "parts/riser_slider_32.stl": "3d658c3368e2775386a8cce20b919cc1981a1c4fca402c1307edb7fcf4155f33",
+    "parts/riser_washer_32.3mf": "33a6e2e342447b57cc29a1baf3e9167a35c5d50d99b5e9766c9b430960ac04d6",
+    "parts/riser_washer_32.stl": "b2604cf506156aa2e97d7aac9e1d610b038220b24227eb0573af936d81ba6dd1",
+    "parts/riser_slider_148.3mf": "270e8b1ec2e30693a2c8fda6aa9b88449142a00b546e9dfaa9702f4940c99382",
+    "parts/riser_slider_148.stl": "ccf314fdd113c2ade1aa05091bcb1f8db0caab9eb0d6fa6310cdf1f653353d0a",
+    "parts/riser_washer_148.3mf": "c39d840ea64b5971c4ebd231d96604ac46ceb5c0f2d7243b00c9673b2849c8d1",
+    "parts/riser_washer_148.stl": "a9e7401b0811c4572b1b0d6ed151b69b2948abf93036b9652c7741de69d5cb8b",
+    "parts/gpu_tail_support.3mf": "82e78533a3a2335b41b5f73d873f625a12ba73433bb50752c1758c71ef4526cd",
+    "parts/gpu_tail_support.stl": "998427cd46cdab3a036a05bc4e0e88d969afdc427faee256b62964ea8fe673cf",
+    "parts/io_board_bracket.3mf": "c2d60d16d70eced996fa770cbdbb6c07f4ba047d2aea9a8eedfdd67d2d76d66e",
+    "parts/io_board_bracket.stl": "b9e12c9073b8dc94c36ec52d248cfccb530e1aca919038c3f35782d8ef9e6a79",
+    "parts/io_washer.3mf": "34a2acae29a99c931528c4eb7e0c2944b30d84e5b17be363186223146384cf51",
+    "parts/io_washer.stl": "5f54d36eaedfbc42a4a91bcb92f5ef761f4d454880f6994a06d7b806e6b6a7c7",
+    "parts/fpc_clamp.3mf": "8d9e2fc1e82d32184114f5c3fe7ba357a9414a0830c78b991eae5c230821e0f4",
+    "parts/fpc_clamp.stl": "4495a86826480a2602e07e826902f1621906aa8d618487be978d52c667c5b165",
+    "parts/fan_6015_grille.3mf": "241eae15ac16185ced859211193661712f5ac31ea17448e7d318a75375e8236b",
+    "parts/fan_6015_grille.stl": "6c21b2db4e92e2d7b274c72d0ed8da2776db99dcb27a4f7c422da251b53b81d5",
+    "parts/fan_6015_blank_cover.3mf": "f53e54eafc22dd0c01db560bc0fe0145b5ed7686cd87dfc75b1ec8fa3f6e41e7",
+    "parts/fan_6015_blank_cover.stl": "71f2b22afd455991caa4f052be9c284d6a81b4b7ab58bf0c94e376a73e96bb5a",
+    "parts/unibody_base_tub.3mf": "716d84e4bf448b3dd61fa317247b6d4126a7417e89f717cecfc6c1d7c8d459d9",
+    "parts/unibody_base_tub.stl": "29a1f6ecb3d4179d2fb772e3b74866c4f7b0cd5ea5628b992ee78770e5da210d",
+    "parts/unibody_lid.3mf": "468b558121ecc2cd4a9816c40feaa55674a58c5df481ec3f9f5f82ee46ab11b7",
+    "parts/unibody_lid.stl": "eca4dcc5fce1711481c883c01422f60eab940e00ad4e2c42e9cccf10268fa816",
+    "parts/unibody_insulator.3mf": "5840d2e45080ff87c1b53d01493005425c66bc2364370a214466035bc9744289",
+    "parts/unibody_insulator.stl": "2aed1860f5a96f94fb678bcc8f247797cbb540303301b80d197dfb678eddbbc5",
+    "parts/unibody_deck.3mf": "2d9dcd4cf70c17924be930d7689f11d333ea63c3ef543ec99fc65b44dcf29ead",
+    "parts/unibody_deck.stl": "333b10a5680000f291ed77418e02e2b801781867450111f526cda7dd38fb5711",
+    "parts/unibody_front.3mf": "e104a85d7d2ae4af1b225e52a9ee788c8d08d0f2227920b838013617ac5ede48",
+    "parts/unibody_front.stl": "0c40b57a5b2c8a8147f7f9b64832b9b6e63c612f25080fc1f163f94e2bdea96b",
+    "parts/rear_vent_beam.3mf": "4a7985f813bc6da5d42ca6baf631e82388b7230f40bbd9578bacb8aadd28f2b6",
+    "parts/rear_vent_beam.stl": "884da757a8616ee4da71b5cfce8f841381e0036da3e2c14549537f1aee3e5a0c",
+    "parts/duct.3mf": "fe4e04cfe94dc2ec81768b4e4694e8fbb70431f9fc74f05fa9ae78c56ef07286",
+    "parts/duct.stl": "a28ac064292de3f59fd4d8a285256c18828a201b7de188ed3629f818c5e27389",
+    "parts/tail_slide.3mf": "bcf2456bacfdb25061d7c4733919897ba5530c0c4ff48e3d9bfdc125dbee2a81",
+    "parts/tail_slide.stl": "b321a98c827dd233c37e15e81356233c79dcab3f3bc6ea8ec8951d1340867721",
+    "parts/fan_clamp.3mf": "a1b056f546f672c400a7e4730aa3e7320ae28639e145cfc93add9d9df25d539c",
+    "parts/fan_clamp.stl": "6e6c1b8795b25e062a038f43f309b2c761f9add2394ac2c83d85a6ded4fe3beb",
+    "reference_models/unibody_shell_only.glb": "58223002f878df49850d2a476d0ac0a8a755f515f96c569cab824072d23f42b3",
+    "reference_models/unibody_with_hardware.glb": "8ecf9ce579adc6754b2adbf196562f321bf89c6ef3094df2f324d16e113bfb37",
+    "reference_models/unibody_assembly.step": "d7b5c7f7c07b69859d422e49f292d31e735393973069663eb09bf83ad58c6fa2"
+  }
+}

@@ -1,4 +1,22 @@
-# AI 参数化建模与 3D 打印实战工作流（水月雨 Pill 桌面支架）
+# AI 参数化建模与 3D 打印实战工作流
+
+**[AI 实战手册 · 8 套可复制提示词](AI_PROMPTS.md)** ｜ [Dell 3501 机箱](projects/dell3501-mini-pc/README.md) ｜ [水月雨 Pill 支架](projects/moondrop-pill-stand/README.md) ｜ [开源工具清单](tools/README.md)
+
+## 最新旗舰 · Dell 3501 小主机机箱
+
+**[v8 · A1 mini 17 盘企口版](projects/dell3501-mini-pc/v8_a1mini_refined/README.md)** 适合 180 mm 热床。**[v9 · R4 一体 37 件版](projects/dell3501-mini-pc/v9_unibody_standard/README.md)** 需要能放下 254 mm 大板的热床，可少装 32 颗 M3。两版都保留可拆挡板、侧抽硬盘托盘和可选 6015 后排风。
+
+[![Dell 3501 两版整机、企口、风扇罩、内部硬件及仿真速览](docs/screenshots/dell3501_showcase_grid.png)](projects/dell3501-mini-pc/README.md)
+
+[选版本与备料](projects/dell3501-mini-pc/README.md) · [v8 分盘文件](projects/dell3501-mini-pc/v8_a1mini_refined/plates/README_PLATES.md) · [v9 零件清单](projects/dell3501-mini-pc/v9_unibody_standard/parts/README_PARTS.md) · [热、风道与结构对比](projects/dell3501-mini-pc/v9_unibody_standard/simulation/README.md)
+
+## 如何用 AI 改成自己的版本
+
+打开 **[AI_PROMPTS.md](AI_PROMPTS.md)**，选一个模板，填入硬件尺寸、打印机和验收条件。第一次试装建议先打印孔位或企口试配条，把偏差交给 AI 调整。
+
+[![拍照标定、填写提示词、生成校验、切片试装与反馈](docs/screenshots/ai_workflow_overview.png)](AI_PROMPTS.md)
+
+## 支架案例与工具索引
 
 这是一个结合 **AI 辅助参数化建模（Code-CAD）+ 拓竹 FDM 3D 打印实测迭代** 的开源工作流仓库，包含：
 
@@ -33,6 +51,8 @@
 ```text
 .
 ├── README.md                          # 本说明
+├── AI_PROMPTS.md                      # 环境准备与 8 套 AI 实战模板
+├── docs/screenshots/                  # Dell 全景与 AI 工作流程图
 ├── ATTRIBUTION.md                     # 第三方开源项目出处与许可证清单
 ├── tools/
 │   ├── clone-repos.ps1                # 一键浅克隆 10 个独立开源 AI-CAD 仓库
@@ -40,6 +60,9 @@
 │   └── examples/
 │       └── flange_demo_build123d.py   # build123d 参数化法兰盘入门示例
 └── projects/
+    ├── dell3501-mini-pc/
+    │   ├── v8_a1mini_refined/         # 17 盘、共用 CAD 与回读校验
+    │   └── v9_unibody_standard/       # 37 件、影棚渲染与两版仿真
     └── moondrop-pill-stand/
         ├── moondrop_pill_stand.py     # 全参数化建模源码（build123d 0.15）
         ├── render_previews.py         # 多角度渲染 + 水密与悬空占比诊断
@@ -53,7 +76,7 @@
         └── README.md                  # 打印参数与 MakerWorld 发布检查清单
 ```
 
-## 快速复用
+## 快速复用 Pill 支架与工具
 
 ### 1. 安装独立 Python 建模环境
 

@@ -2,7 +2,7 @@
 
 **推荐直接关闭支撑打印。** 打开 `moondrop_pill_stand.3mf`，保持原方向，平底贴床。两端半球下缘已由一体底裙承托，唯一超过 45° 的区域在后墙 USB-C 孔顶。v5 已通过几何检查，底面实打效果和厚护套插头间隙仍待验证。
 
-参考 `../pill照片/` 中实拍外观与参考图设计，使用 `build123d 0.15`（纯解析 B-Rep 胶囊体，无外部 CAD 宿主依赖）参数化建模，面向 **拓竹 Bambu Lab 打印机** 与 **MakerWorld 开源平台发布**。
+参考实物外观与尺寸设计，使用 `build123d 0.15`（纯解析 B-Rep 胶囊体，无外部 CAD 宿主依赖）参数化建模，面向 **拓竹 Bambu Lab 打印机** 与 **MakerWorld 开源平台发布**。
 
 ## 1. 文件清单
 
@@ -36,8 +36,9 @@
 若需改档，保持 `CASE_DIAMETER` 和 `LENGTH_CLEARANCE` 不变，将 `FIT_CLEARANCE` 设为（目标内径 − 39.3）÷ 2。重建模型、预览并检查 STL 可运行以下命令。
 
 ```powershell
-& "D:\3我的项目\ai-cad-tools\.venv\Scripts\python.exe" "D:\3我的项目\ai拓竹3d建模\pill\moondrop_pill_stand.py"
-& "D:\3我的项目\ai-cad-tools\.venv\Scripts\python.exe" "D:\3我的项目\ai拓竹3d建模\pill\render_previews.py"
+# 在本 README 所在目录运行
+& ..\..\.venv\Scripts\python.exe -B moondrop_pill_stand.py
+& ..\..\.venv\Scripts\python.exe -B render_previews.py
 ```
 
 ## 3. 设计亮点

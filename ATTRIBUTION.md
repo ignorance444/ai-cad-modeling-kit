@@ -37,3 +37,17 @@
 
 - 「水月雨 / MOONDROP」、「PILL」、「拓竹 / Bambu Lab」、「MakerWorld」等商标及产品名称归各自权利人所有。
 - 本案例中的桌面支架为个人原创参数化配件设计，**与水月雨或拓竹官方无隶属或背书关系**。
+
+## 四、Dell 3501 小主机机箱
+
+[v8 与 v9 机箱](projects/dell3501-mini-pc/README.md) 作者及署名为 **pinuocao <jiahao592@qq.com>**。机箱及 [硬件参考模型](projects/dell3501-mini-pc/v8_a1mini_refined/hardware.py) 由作者按装配坐标和尺寸原创参数化建模。主板、显卡、电源、风扇、电池、硬盘等仅用于展示和包络校验，未分发厂商 CAD 或拆机照片。Dell、Inspiron 等名称与商标归各自权利人所有，项目与 Dell 官方无隶属或背书关系。
+
+| 依赖或素材来源 | 在本项目中的用途 |
+|---|---|
+| [build123d](https://github.com/build123d/build123d) · [nanocct](https://pypi.org/project/nanocct/) | 参数化实体、OCCT 布尔求交、STEP 导出及回读 |
+| [lib3mf](https://github.com/3MFConsortium/lib3mf) · [trimesh](https://github.com/mikedh/trimesh) | 3MF 二进制读写与严格校验、STL 拓扑检查和 GLB 场景 |
+| `threejs_materials` | 原影棚渲染的材质与贴图参考，成图沿用早期硬件外观。未打包原始贴图库，具体素材权利以各自来源为准 |
+| [NumPy](https://numpy.org/) · [SciPy](https://scipy.org/) | 风道压力平衡、稳态热网络、势流及薄板稀疏方程求解 |
+| [Pillow（PIL）](https://python-pillow.org/) · [Matplotlib](https://matplotlib.org/) | 渲染标注、文档拼图与热流、结构结果绘图 |
+
+脚本沿用 [MIT](LICENSE-MIT)。[根许可](LICENSE) 中对 Pill 模型的条款明确列出适用目录，未单列 Dell 模型和图像的授权范围。再发布这些资产前请向作者确认许可，并保留署名及有关第三方声明。
